@@ -1,0 +1,16 @@
+# Large datasets and trained model artifacts (excluded for size — see README)
+Poisoned_Data_24K.json
+Helpful_Data_10K.json
+*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
